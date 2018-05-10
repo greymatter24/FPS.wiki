@@ -1,0 +1,3 @@
+Welcome to the FPS wiki!
+
+**Fluency Profiling System** is a set of algorithms for analysing the temporal characteristics of natural speech. Temporal analysis is carried out by examining the distributions of the durations of measurable speech components, namely speech segment durations and pause durations. FPS is a fully automated system for determining the locations of speech–pause transitions and estimating the temporal parameters of both speech and pause distributions in natural speech. We use the properties of Gaussian mixture models at several stages of the analysis, in order to identify theoretical components of the data distributions, to classify speech components, to compute durations, and to calculate the relevant statistics
